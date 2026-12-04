@@ -1,5 +1,5 @@
 {
-  "version": "0.37.0",
+  "version": "0.39.4",
   "hashes": {
     "0.26.0": {
       "apm-darwin-arm64.tar.gz": "febddd0a8beb4be7b411e708ed746937a14482d5e0935eb776b7f35e320654df",
@@ -502,6 +502,13 @@
       "apm-linux-arm64.tar.gz": "3c488d89c061f31df271bc3cf44b551053da77b97f389cc558d99cbc643f3dde",
       "apm-linux-x86_64.tar.gz": "04f9509f1d879e8814907b67cbcd33a2f12e4556cdb18a49062a241ce1aff7b9",
       "apm-windows-x86_64.zip": "422e575a4b60a7532afbfbc655e7e8d85e802dc3651bb9dedd0c131490d3be90"
+    },
+    "0.39.4": {
+      "apm-darwin-arm64.tar.gz": "32a2350052331b55f1c12f8dc9c847550c7e54922a3fbfc0e77536b5e4ddb357",
+      "apm-darwin-x86_64.tar.gz": "9eb0aaeba050aefb101be49540504006dbd8501e59de6e19c4280c7183b6b3e1",
+      "apm-linux-arm64.tar.gz": "16e388d8c9da852e8f0f896009e784f6775bd6eaf709ce54e510f6d10725ab9b",
+      "apm-linux-x86_64.tar.gz": "ecc3662ded71e3edf4ce667433139fded71f00c1a6a29f57e074001d8b3f4948",
+      "apm-windows-x86_64.zip": "9537cce19943df82a12e1fcb7e0bb7f1647ca24be16d607b2c14fcd09cb69448"
     }
   }
 }
